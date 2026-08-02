@@ -1,0 +1,3 @@
+#!/bin/sh
+# Governance gate of record (docs/AGENT_GOVERNANCE.md §7). Bypass (--no-verify) is owner-only.
+exec node "$(git rev-parse --show-toplevel)/scripts/slice-check.mjs" precommit

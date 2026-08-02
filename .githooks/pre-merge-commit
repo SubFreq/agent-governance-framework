@@ -1,0 +1,3 @@
+#!/bin/sh
+# Merge commits go through the same governance gate.
+exec node "$(git rev-parse --show-toplevel)/scripts/slice-check.mjs" precommit

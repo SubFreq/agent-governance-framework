@@ -1,0 +1,16 @@
+{
+  "name": "agent-governance-framework",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Git-enforced governance for AI coding agents: advisor/orchestrator/implementor/reviewer seats, deterministic phase gates, append-only decision ledger, telemetry-driven post-mortems.",
+  "type": "module",
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "lint": "echo 'replace with your lint command' && exit 0",
+    "typecheck": "echo 'replace with your typecheck command' && exit 0",
+    "test": "echo 'replace with your test command' && exit 0"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
